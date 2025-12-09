@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Azure4_2": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
